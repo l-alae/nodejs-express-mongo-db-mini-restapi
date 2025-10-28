@@ -1,0 +1,14 @@
+* { box-sizing: border-box; }
+body { font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial; background:#f5f7fb; margin:0; padding:20px; }
+main { max-width:720px; margin:0 auto; background:#fff; padding:20px; border-radius:8px; box-shadow:0 6px 18px rgba(20,30,40,0.08); }
+h1{margin:0 0 12px}
+form{display:flex; gap:8px; margin-bottom:16px}
+input#taskText{flex:1; padding:10px; border:1px solid #ddd; border-radius:6px}
+button{padding:10px 14px; border:0; background:#007bff; color:#fff; border-radius:6px; cursor:pointer}
+ul#tasks{list-style:none; padding:0; margin:0}
+li.task{display:flex; align-items:center; justify-content:space-between; padding:10px; border-bottom:1px solid #eee}
+.task .left{display:flex; align-items:center; gap:10px}
+.task input[type="checkbox"]{width:18px; height:18px}
+.task .text{font-size:16px}
+.task.done .text{ text-decoration:line-through; color:#888 }
+.task button{background:transparent; border:0; color:#d33; cursor:pointer}
